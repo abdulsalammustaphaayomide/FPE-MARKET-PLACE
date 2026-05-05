@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FPE Marketplace - Buy & Sell</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">🌐 FPE Marketplace</div>
+            <ul class="nav-links">
+                <li><a href="#" onclick="loadPage('home'); return false;">Home</a></li>
+                <li><a href="#" onclick="loadPage('products'); return false;">Products</a></li>
+                <li><a href="#" onclick="loadPage('orders'); return false;">Orders</a></li>
+                <li><a href="#" onclick="loadPage('about'); return false;">About</a></li>
+            </ul>
+            <div class="auth-buttons" id="authButtons">
+                <button class="btn btn-secondary" onclick="loadPage('login'); return false;">Login</button>
+                <button class="btn btn-secondary" onclick="loadPage('signup'); return false;">Sign Up</button>
+            </div>
+        </nav>
+    </header>
+
+    <main id="app">
+        <!-- Pages will load here -->
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About FPE Marketplace</h4>
+                <p>Buy and sell amazing products securely and easily.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Created by</h4>
+                <p><strong>ABDULSALAM MUSTAHA AYOMIDE</strong></p>
+                <p>Also known as <em>Mr. Nobody</em> | <em>Mustey Tech</em></p>
+                <p>Full-Stack Developer & Tech Enthusiast</p>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Email: <a href="mailto:abdulsalammustaphaayomide@gmail.com">abdulsalammustaphaayomide@gmail.com</a></p>
+                <p>Secure. Fast. Reliable.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 FPE Marketplace. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="/app.js"></script>
+</body>
+</html>
